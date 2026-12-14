@@ -1,0 +1,9 @@
+<resources>
+    <string name="module_description">为 ColorOS 时钟添加以固定日期为起点、持续循环的 14 天闹钟。</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:colorAccent">#0066FF</item>
+        <item name="android:windowBackground">#F7F9FF</item>
+    </style>
+</resources>

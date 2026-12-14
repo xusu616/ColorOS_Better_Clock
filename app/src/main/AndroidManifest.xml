@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <permission android:name="com.xvsu.cyproterone.CONFIGURE" android:protectionLevel="signature" />
+    <uses-permission android:name="com.xvsu.cyproterone.CONFIGURE" />
+    <queries><package android:name="com.coloros.alarmclock" /></queries>
+    <application android:label="Cyproterone" android:description="@string/module_description"
+        android:icon="@drawable/ic_launcher" android:theme="@style/AppTheme"
+        android:allowBackup="false" android:supportsRtl="true">
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <provider android:name=".ConfigProvider" android:authorities="com.xvsu.cyproterone.config"
+            android:exported="true" android:grantUriPermissions="true" android:directBootAware="true" />
+    </application>
+</manifest>
